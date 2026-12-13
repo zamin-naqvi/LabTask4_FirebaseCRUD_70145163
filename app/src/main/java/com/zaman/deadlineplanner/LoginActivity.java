@@ -75,6 +75,9 @@ public class LoginActivity extends AppCompatActivity {
                 Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
         ((android.widget.TextView) tvCreate).setText(span);
 
+        etEmail.addTextChangedListener(new ClearError(tilEmail));
+        etPassword.addTextChangedListener(new ClearError(tilPassword));
+
         btnLogin.setOnClickListener(v -> {
             if (!validate()) return;
             setBusy(true);
@@ -137,6 +140,27 @@ public class LoginActivity extends AppCompatActivity {
         progress.setVisibility(busy ? View.VISIBLE : View.INVISIBLE);
         btnLogin.setEnabled(!busy);
         tvCreate.setEnabled(!busy);
+    }
+
+    private static class ClearError implements android.text.TextWatcher {
+        private final TextInputLayout layout;
+
+        ClearError(TextInputLayout layout) {
+            this.layout = layout;
+        }
+
+        @Override
+        public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+        }
+
+        @Override
+        public void onTextChanged(CharSequence s, int start, int before, int count) {
+            layout.setError(null);
+        }
+
+        @Override
+        public void afterTextChanged(android.text.Editable s) {
+        }
     }
 
     private void openMain() {

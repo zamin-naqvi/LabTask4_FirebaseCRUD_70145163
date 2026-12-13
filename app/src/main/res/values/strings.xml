@@ -16,6 +16,7 @@
     <string name="course">Course</string>
     <string name="type">Type</string>
     <string name="due_date">Due date</string>
+    <string name="due_prefix">Due %1$s</string>
     <string name="status">Status</string>
     <string name="pending">Pending</string>
     <string name="done">Done</string>

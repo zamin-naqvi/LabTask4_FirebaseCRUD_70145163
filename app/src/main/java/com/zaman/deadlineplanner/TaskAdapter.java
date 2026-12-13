@@ -88,7 +88,7 @@ public class TaskAdapter extends RecyclerView.Adapter<TaskAdapter.TaskViewHolder
             boolean done = AddEditActivity.STATUS_DONE.equals(task.getStatus());
             tvTitle.setText(task.getTitle());
             tvCourse.setText(task.getCourse());
-            tvDue.setText(c.getString(R.string.due_date) + " " + task.getDueDate());
+            tvDue.setText(c.getString(R.string.due_prefix, task.getDueDate()));
             tvType.setText(task.getType());
 
             int bg;

@@ -2,6 +2,8 @@ package com.zaman.deadlineplanner;
 
 import android.app.DatePickerDialog;
 import android.os.Bundle;
+import android.text.Editable;
+import android.text.TextWatcher;
 import android.view.View;
 import android.widget.ArrayAdapter;
 import android.widget.RadioGroup;
@@ -89,6 +91,8 @@ public class AddEditActivity extends AppCompatActivity {
         adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
         spType.setAdapter(adapter);
 
+        clearErrorOnType(etTitle, tilTitle);
+        clearErrorOnType(etCourse, tilCourse);
         etDueDate.setOnClickListener(v -> showDatePicker());
         tilDate.setEndIconOnClickListener(v -> showDatePicker());
 
@@ -107,6 +111,23 @@ public class AddEditActivity extends AppCompatActivity {
             loadTask();
             btnSave.setOnClickListener(v -> updateTask());
         }
+    }
+
+    private void clearErrorOnType(TextInputEditText field, TextInputLayout layout) {
+        field.addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {
+            }
+
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {
+                if (s.length() > 0) layout.setError(null);
+            }
+
+            @Override
+            public void afterTextChanged(Editable s) {
+            }
+        });
     }
 
     private void setStatusEnabled(boolean enabled) {

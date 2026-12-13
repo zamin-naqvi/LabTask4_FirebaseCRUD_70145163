@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal">#0B5D5E</color>
+    <color name="teal_dark">#084647</color>
+    <color name="teal_light">#CDEBEA</color>
+    <color name="on_teal">#FFFFFF</color>
+    <color name="bg">#F3F6F6</color>
+    <color name="card">#FFFFFF</color>
+    <color name="card_done">#ECEFEF</color>
+    <color name="ink">#152022</color>
+    <color name="ink_2">#55636A</color>
+    <color name="ink_done">#8E9A9F</color>
+    <color name="outline">#C4CDD0</color>
+    <color name="error">#BA1A1A</color>
+    <color name="pending">#C77700</color>
+    <color name="done">#2E7D32</color>
+
+    <color name="type_assignment_bg">#DCE7FB</color>
+    <color name="type_assignment_fg">#1F4FA3</color>
+    <color name="type_quiz_bg">#FCEBC7</color>
+    <color name="type_quiz_fg">#8A5A00</color>
+    <color name="type_project_bg">#EBDDF8</color>
+    <color name="type_project_fg">#6A2FA0</color>
+    <color name="type_exam_bg">#FADBD8</color>
+    <color name="type_exam_fg">#A3261A</color>
+    <color name="type_done_bg">#DDE3E5</color>
+    <color name="type_done_fg">#6B777C</color>
+</resources>

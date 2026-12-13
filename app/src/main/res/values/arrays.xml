@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="task_types">
+        <item>Assignment</item>
+        <item>Quiz</item>
+        <item>Project</item>
+        <item>Exam</item>
+    </string-array>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.DeadlinePlanner" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/teal</item>
+        <item name="colorOnPrimary">@color/on_teal</item>
+        <item name="colorPrimaryContainer">@color/teal_light</item>
+        <item name="colorOnPrimaryContainer">@color/teal_dark</item>
+        <item name="colorSecondary">@color/teal</item>
+        <item name="colorSecondaryContainer">@color/teal_light</item>
+        <item name="colorOnSecondaryContainer">@color/teal_dark</item>
+        <item name="colorError">@color/error</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="colorSurface">@color/bg</item>
+        <item name="colorOnSurface">@color/ink</item>
+        <item name="colorOnSurfaceVariant">@color/ink_2</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorSurfaceContainerLow">@color/card</item>
+        <item name="colorSurfaceContainerHigh">@color/card</item>
+        <item name="android:windowBackground">@color/bg</item>
+    </style>
+
+    <style name="Toolbar.Teal" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/teal</item>
+        <item name="titleTextColor">@color/on_teal</item>
+        <item name="subtitleTextColor">@color/teal_light</item>
+        <item name="navigationIconTint">@color/on_teal</item>
+    </style>
+
+    <style name="FieldLabel">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/ink_2</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>
